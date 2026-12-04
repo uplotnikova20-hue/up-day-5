@@ -12,7 +12,7 @@
 <body>
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
         <div class="container">
-            <a class="navbar-brand" href="/">🏛️ Конференции.РФ</a>
+            <a class="navbar-brand" href="/">Конференции.РФ</a>
             @if(session('user_id'))
                 <div class="ms-auto d-flex align-items-center gap-2">
                     <span class="text-white"><i class="bi bi-person-circle"></i> {{ session('user_name') }}</span>
